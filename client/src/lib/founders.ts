@@ -22,5 +22,5 @@ export const FOUNDERS_DATA: Founder[] = [
   { name: "Jordan Lee", company: "HoloMeet", batch: "F24", description: "Light-field displays for telepresence.", email: "jordan@holomeet.com" }
 ].map(f => ({
   ...f,
-  img: `https://api.dicebear.com/7.x/avataaars/svg?seed=${f.name}&backgroundColor=18181b,27272a&clothing=blazerAndShirt,collarAndSweater&clothingColor=3b82f6,8b5cf6,f43f5e&skinColor=edb98a,f8d25c,ffdbb4`
+  img: `https://api.dicebear.com/7.x/avataaars/svg?seed=${f.name}&clothing=blazerAndShirt,collarAndSweater&clothingColor=3b82f6,8b5cf6,f43f5e&skinColor=edb98a,f8d25c,ffdbb4`
 }));

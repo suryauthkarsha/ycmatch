@@ -104,7 +104,7 @@ export default function Home() {
       <div className="flex-1 w-full max-w-4xl mx-auto flex flex-col items-center justify-center pb-4 relative">
         
         {/* Rules / Instructions in Top Area */}
-        <div className="mb-4 text-xs font-bold tracking-[0.2em] text-zinc-600 uppercase flex items-center gap-6 opacity-80 select-none">
+        <div className="mb-16 text-xs font-bold tracking-[0.2em] text-zinc-600 uppercase flex items-center gap-6 opacity-80 select-none">
           <span className="flex items-center gap-1.5"><ArrowLeft size={14}/> REJECT</span>
           <span className="text-zinc-700">|</span>
           <span className="flex items-center gap-1.5">MATCH <ArrowRight size={14}/></span>
