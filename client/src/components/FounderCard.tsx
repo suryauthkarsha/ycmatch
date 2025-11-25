@@ -31,7 +31,7 @@ export const FounderCard = ({ founder, style, onMouseDown, onTouchStart }: Found
         </div>
 
         {/* Info Area */}
-        <div className="absolute bottom-0 w-full px-6 pb-6 pt-4 flex flex-col justify-end z-10 bg-[#18181b]">
+        <div className="absolute bottom-0 w-full px-6 pb-8 pt-4 flex flex-col justify-end z-10 bg-[#18181b]">
           
           <div className="flex items-start justify-between mb-1">
             <div>
