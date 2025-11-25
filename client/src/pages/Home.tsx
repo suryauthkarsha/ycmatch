@@ -157,6 +157,7 @@ export default function Home() {
                   >
                      <FounderCard 
                        founder={founder} 
+                       isTop={isTop}
                        onMouseDown={isTop ? (e) => handlePointerDown(e) : undefined}
                        onTouchStart={isTop ? (e) => handlePointerDown(e) : undefined}
                      />

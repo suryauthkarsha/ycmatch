@@ -5,9 +5,10 @@ interface FounderCardProps {
   style?: React.CSSProperties;
   onMouseDown?: (e: React.MouseEvent) => void;
   onTouchStart?: (e: React.TouchEvent) => void;
+  isTop?: boolean;
 }
 
-export const FounderCard = ({ founder, style, onMouseDown, onTouchStart }: FounderCardProps) => {
+export const FounderCard = ({ founder, style, onMouseDown, onTouchStart, isTop = false }: FounderCardProps) => {
   return (
     <div 
       className="absolute top-0 left-0 w-full h-full select-none touch-none"
@@ -23,15 +24,27 @@ export const FounderCard = ({ founder, style, onMouseDown, onTouchStart }: Found
       </div>
 
       {/* 2. Avatar Image - Popping out */}
-      {/* h-[110%] to make it slightly larger than the container and pop out the top */}
-      <div className="absolute bottom-0 left-0 w-full h-[100%] z-10 pointer-events-none flex items-end justify-center">
-        <img 
-          src={founder.img} 
-          alt={founder.name} 
-          className="h-[115%] w-[120%] max-w-none object-cover object-top mb-[-2px]" 
-          draggable="false"
-        />
-      </div>
+      {/* Only show the full pop-out avatar if it's the top card to prevent overlap */}
+      {isTop ? (
+        <div className="absolute bottom-0 left-0 w-full h-[100%] z-10 pointer-events-none flex items-end justify-center animate-in fade-in duration-300">
+          <img 
+            src={founder.img} 
+            alt={founder.name} 
+            className="h-[115%] w-[120%] max-w-none object-cover object-top mb-[-2px]" 
+            draggable="false"
+          />
+        </div>
+      ) : (
+        // For cards behind, we clip the image inside the card boundaries so heads don't float
+        <div className="absolute bottom-0 left-0 w-full h-[88%] z-10 pointer-events-none flex items-end justify-center overflow-hidden rounded-[24px]">
+           <img 
+            src={founder.img} 
+            alt={founder.name} 
+            className="h-[130%] w-[120%] max-w-none object-cover object-top mb-[-2px] opacity-50 grayscale-[30%]" 
+            draggable="false"
+          />
+        </div>
+      )}
 
       {/* 3. Content Overlay - Text & Gradient (Clips the bottom of the avatar) */}
       <div className="absolute bottom-0 w-full h-[88%] rounded-[24px] overflow-hidden z-20 pointer-events-none border border-zinc-800/50">
