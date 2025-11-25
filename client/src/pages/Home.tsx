@@ -122,7 +122,7 @@ export default function Home() {
           </button>
 
           {/* Card Stack */}
-          <div className="relative w-full max-w-sm aspect-[3/4.6] max-h-[70vh] card-container z-10">
+          <div className="relative w-full max-w-sm aspect-[3/4.6] max-h-[65vh] card-container z-10">
             {founders.length === 0 ? (
               <div className="absolute inset-0 flex flex-col items-center justify-center text-center z-10 glass-effect rounded-[24px] p-8 animate-in fade-in zoom-in duration-500">
                 <div className="w-16 h-16 bg-[#F26522] flex items-center justify-center text-white text-3xl font-bold rounded-md mb-6 shadow-lg">Y</div>

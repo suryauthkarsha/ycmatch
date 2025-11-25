@@ -23,7 +23,7 @@ export const FounderCard = ({ founder, style, onMouseDown, onTouchStart }: Found
           <img 
             src={founder.img} 
             alt={founder.name} 
-            className="h-full w-full object-cover select-none pointer-events-none" 
+            className="h-full w-full object-cover object-top select-none pointer-events-none" 
             draggable="false"
           />
           {/* Gradient Overlay for Text Readability */}
